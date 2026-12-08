@@ -1,0 +1,10 @@
+{
+  "debug-profiles": [
+    {
+      "id": "2807f74a-2c9a-4388-a106-bc57ded03d0a",
+      "type": "gdb",
+      "name": "E:\\CLion 2026.2.2\\bin\\gdb\\win\\x64\\bin\\gdb.exe",
+      "executable": "E:\\CLion 2026.2.2\\bin\\gdb\\win\\x64\\bin\\gdb.exe"
+    }
+  ]
+}
